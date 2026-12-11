@@ -49,12 +49,6 @@ seqs = tok.texts_to_sequences(sentences)
 maxlen = max(len(s) for s in seqs)
 X = pad_sequences(seqs,maxlen = maxlen,padding = 'post')
 y = labels
-     
-
-print(X[0])
-     
-
-array([ 3, 26,  2,  7,  0], dtype=int32)
 
 
 embed_dim = 16
